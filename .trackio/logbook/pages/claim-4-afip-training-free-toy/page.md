@@ -1,0 +1,2 @@
+# Claim 4 — AFIP formula toy
+A deterministic local fixed-logit toy implements Eq. 2, Eq. 6, and Eq. 8: top-head absolute-score mean/variance regularization, an 8-token historical visual-attention window, and the text–visual dominance gate. The active control applies correction; an over-dominant-text control has `D >= tau` and leaves logits unchanged. This is a method-component toy only, not a LLaVA or CHAIR benchmark reproduction.

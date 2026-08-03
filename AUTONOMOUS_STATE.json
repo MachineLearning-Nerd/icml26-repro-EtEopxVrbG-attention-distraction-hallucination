@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "openreview_id": "EtEopxVrbG",
-  "phase": "claim_1_source_cpu_audit_complete_inconclusive",
-  "next_action": "claim_4_training_free_afip_formula_toy",
+  "phase": "claim_4_afip_formula_toy_complete",
+  "next_action": "independent_review_claim_4_toy",
   "active_run_ids": [],
   "claim_attempt_counts": {
     "1": 1,
     "2": 0,
     "3": 0,
-    "4": 0,
+    "4": 1,
     "5": 0,
     "6": 0
   },
@@ -19,6 +19,15 @@
     "scope": "Source/CPU audit only; no LLaVA attention traces or CHAIR benchmark were executed.",
     "evidence": [
       "outputs/claim1_source_audit/summary.json"
+    ]
+  },
+  "claim_4_outcome": {
+    "verdict": "toy",
+    "scope": "Deterministic fixed-logit local implementation of AFIP Eq.2/6/8 with 8-token history and active/inactive gate controls; not LLaVA/CHAIR or training-free end-to-end verification.",
+    "evidence": [
+      "outputs/claim4_afip_formula_toy/summary.json",
+      "outputs/claim4_afip_formula_toy/raw.json",
+      "outputs/claim4_afip_formula_toy/SHA256SUMS"
     ]
   }
 }
