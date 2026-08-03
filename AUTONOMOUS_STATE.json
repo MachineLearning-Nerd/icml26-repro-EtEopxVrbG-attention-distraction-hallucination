@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "openreview_id": "EtEopxVrbG",
+  "phase": "claim_1_source_cpu_audit_complete_inconclusive",
+  "next_action": "claim_4_training_free_afip_formula_toy",
+  "active_run_ids": [],
+  "claim_attempt_counts": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0
+  },
+  "publication_allowed": false,
+  "compute_policy": "local CPU/local GTX 1050 only; no HF cpu-upgrade, Jobs, paid, or remote compute",
+  "claim_1_outcome": {
+    "verdict": "inconclusive",
+    "scope": "Source/CPU audit only; no LLaVA attention traces or CHAIR benchmark were executed.",
+    "evidence": [
+      "outputs/claim1_source_audit/summary.json"
+    ]
+  }
+}

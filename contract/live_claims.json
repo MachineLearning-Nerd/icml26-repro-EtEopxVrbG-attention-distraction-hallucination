@@ -1,0 +1,32 @@
+{
+  "openreview_id": "EtEopxVrbG",
+  "title": "Correcting Visual Blur Induced by Attention Distraction to Reduce Hallucinations: Algorithm and Theory",
+  "arxiv": "2605.24602",
+  "claims": [
+    {
+      "text": "Spatial inconsistency in multi-head attention correlates with hallucinations: real tokens exhibit low-entropy attention distributions while hallucinated tokens show higher-entropy, bimodal distributions (Section 3.2, Finding 1).",
+      "status": "unverified"
+    },
+    {
+      "text": "Visual Attention Ratio (VAR) decreases over the course of generation, and hallucinated tokens disproportionately cluster in low-VAR regions, indicating temporal attenuation of visual focus (Section 3.3, Finding 2, Figure 3).",
+      "status": "unverified"
+    },
+    {
+      "text": "Theorem 5.1 shows cross-head attention inconsistency increases Rademacher complexity, and Theorem 5.2 establishes a tighter generalization error bound when attention heads maintain consistent semantic focus (Section 5, Theorems 5.1 and 5.2).",
+      "status": "unverified"
+    },
+    {
+      "text": "AFIP is training-free, correcting attention distraction via head-level aggregation with mean/variance regularization (Section 4.1, Equation 7) plus a dynamic historical attention enhancement over an 8-token window (Section 4.2, Equation 10).",
+      "status": "unverified"
+    },
+    {
+      "text": "On the CHAIR benchmark at 512 tokens with LLaVA-1.5-7B, AFIP reduces CHAIR_S to 16.8 and CHAIR_I to 4.4 versus the HGAI baseline's 24.6 and 6.4, while raising precision from 86.8 to 91.3 (Table 1).",
+      "status": "unverified"
+    },
+    {
+      "text": "On the POPE benchmark, AFIP achieves leading accuracy across Random (\u226587.11%), Popular (\u226587.70%), and Adversarial (\u226582.87%) evaluation settings (Table 2).",
+      "status": "unverified"
+    }
+  ],
+  "claim_precedence": "claims_anchored.json from live snapshot"
+}

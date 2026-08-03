@@ -1,0 +1,6 @@
+{
+  "source_archive": "evidence/source/arxiv-2605.24602.tar.gz",
+  "source_pdf": "evidence/source/arxiv-2605.24602.pdf",
+  "cpu_feasibility": "Claim 1 benchmark requires LLaVA-1.5-7B/CHAIR and is not locally CPU feasible; source audit is feasible.",
+  "verdict": "inconclusive"
+}
