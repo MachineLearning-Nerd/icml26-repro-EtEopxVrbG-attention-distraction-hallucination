@@ -2,7 +2,8 @@
   "schema_version": 1,
   "openreview_id": "EtEopxVrbG",
   "phase": "claim_4_afip_formula_toy_complete",
-  "next_action": "independent_review_claim_4_toy",
+  "next_action": "independent_review_claim_4_toy_against_paper_formula_scope",
+  "github_repository": "https://github.com/MachineLearning-Nerd/icml26-afip-attention-distraction-hallucination",
   "active_run_ids": [],
   "claim_attempt_counts": {
     "1": 1,
