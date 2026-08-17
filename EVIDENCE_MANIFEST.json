@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "repository": "MachineLearning-Nerd/icml26-afip-attention-distraction-hallucination",
+  "excluded": [
+    "AUTONOMOUS_STATE.json",
+    "EVIDENCE_MANIFEST.json"
+  ],
+  "files": [
+    {"path": ".gitignore", "sha256": "f8d5fac60298133c8aceea4d166a31787faada0d5cf6d204353393704b5fb854"},
+    {"path": ".trackio/logbook/pages/claim-4-afip-training-free-toy/page.md", "sha256": "ba087b3bc5ef023576eace581fd0943e4032d2daad3a4124f6d461f77e665d2b"},
+    {"path": "AUTHOR_THANK_YOU.md", "sha256": "006b22b9e815a3cd089f2d417c901569c9a8af4e5b4f5089fe613040e0aff5f2"},
+    {"path": "BRANCH_AUDIT.md", "sha256": "2d997733f215bee4222389c2d4aeab6dbd813e62fe7c9a54737db3e4e1d948fd"},
+    {"path": "CITATION.cff", "sha256": "f9236e25e22cadd6122cef7f70dfb2be0578e341b9e09041b5444bb4643a8b24"},
+    {"path": "CLAIM_EVIDENCE.md", "sha256": "83757f8a7cedc2c080aaff17eda6cfa66a071035d95d8d95327ef7930aff800a"},
+    {"path": "ENVIRONMENT.md", "sha256": "78124e244691d088a02996604f2f768423bc7d05500a4bf800c0664c3cd36f6b"},
+    {"path": "README.md", "sha256": "8ae108922fbc0b7d49352bdcf0746681254c86fa806af091ad9ea896e26a15fa"},
+    {"path": "REPORT.md", "sha256": "efb863fcbb80b159a54478b49f725fb7285bc38c5d8965adbc24ab76c6f2984f"},
+    {"path": "SOURCE_AUDIT.md", "sha256": "04cdfc19bb81e099838d878df537c07c2de19c60ac166e38d270f9bed5c56cd1"},
+    {"path": "STATUS.md", "sha256": "087f6d949646cf257392aaaf4590b2486b5a4821f19e37d423d45381f3cb626d"},
+    {"path": "branch-audit.md", "sha256": "226bb63906d86ac652edc08170e79b8d5de8d1a378169218c7e3f143083b7289"},
+    {"path": "claims.json", "sha256": "d7a0df6bcbbe25f3cee438cf3ae801e25e08ef591702b3f770c37bfa530b7d11"},
+    {"path": "contract/live_claims.json", "sha256": "4123ea9461ab4788a75831a504f601cccb6f85348cea48e455eca3afbaf99b77"},
+    {"path": "evidence/source/SHA256SUMS", "sha256": "33646f2add9b2910869b6366b24028c3941e19fa8610b9ab9a21290937460849"},
+    {"path": "evidence/source/arxiv-2605.24602.pdf", "sha256": "a11ab032f086aabda3ddb62673dc6e589d29301ccb13dd73e995768e9b185898"},
+    {"path": "evidence/source/arxiv-2605.24602.tar.gz", "sha256": "97fe3f3d8b2930beea25e2aeb7aa213bbab5bd040a394c95834aee5f433dc4cc"},
+    {"path": "outputs/claim1_source_audit/summary.json", "sha256": "de3f561be107d301ceda609862f78b08eead2736945c8f64f5eda6deaf31760b"},
+    {"path": "outputs/claim4_afip_formula_toy/PROTOCOL.md", "sha256": "ab915a8c661311467d00fe52727cf1da19b768318b02cb5c5e8f898f53c15f77"},
+    {"path": "outputs/claim4_afip_formula_toy/SHA256SUMS", "sha256": "a1796f48be74e8b1d3a7de3d578c3fb89e9da3e24527d0f00c2b8b015807993d"},
+    {"path": "outputs/claim4_afip_formula_toy/raw.json", "sha256": "439b1cfed4081785650c3392f39698e985c98e02fbee9881405bde1f9df12360"},
+    {"path": "outputs/claim4_afip_formula_toy/summary.json", "sha256": "59985dc1de18f9e2e1166ec2418b65e7d699003ba5815bf4f0b5320d28dc3445"},
+    {"path": "src/claim4_afip_formula_toy.py", "sha256": "ad0203ba6eb40cf77d2a5602400fdab216f2507cbfdc6471fd083205ef6235eb"},
+    {"path": "tests/test_claim4_afip.py", "sha256": "3abd62d55341377d460359bbe72ef8379449965d644acc4ed38f3cff4f439500"},
+    {"path": "tests/test_contract.py", "sha256": "c20ec48370aa9e4f427f4284feeb0e19bc3b8fb94ede2e8b6b8e0fa5611b8a52"},
+    {"path": "verify_final.py", "sha256": "190d8ec702b41ef2c8d410fe922b3e8477e44fde7eaafcae220fa887c2795584"}
+  ]
+}

@@ -1,8 +1,10 @@
-# AFIP: Source-Pinned ICML 2026 Reproduction Audit
+# AFIP: ICML 2026 Reproduction Audit
 
 This repository is a claim-by-claim reproduction audit for **“Correcting Visual Blur Induced by Attention Distraction to Reduce Hallucinations: Algorithm and Theory.”** It preserves the paper source, records the evidence needed for each claim, and reports the current reproduction boundary honestly.
 
 > **Current status:** Claim 1 is **inconclusive** after a source/CPU audit. Claim 4 has a **deterministic fixed-logit formula toy**. No LLaVA attention traces, model intervention, CHAIR run, or POPE run has been completed in this repository.
+
+The standardized repository name is icml26-afip-attention-distraction-hallucination. The former name was icml26-repro-EtEopxVrbG-attention-distraction-hallucination. The published dossier is defined by CLAIM_EVIDENCE.md, SOURCE_AUDIT.md, ENVIRONMENT.md, REPORT.md, BRANCH_AUDIT.md, claims.json, EVIDENCE_MANIFEST.json, and verify_final.py. Its overall verdict is INCONCLUSIVE_SCOPED_TO_SOURCE_AND_BOUNDED_TOY and publication_allowed is false.
 
 ## Paper and official implementation
 
@@ -47,6 +49,8 @@ The source paper reports experiments on LLaVA-1.5 (7B and 13B), Shikra-7B, MiniG
 
 The repository deliberately does not present the toy as AFIP performance evidence. See STATUS.md and AUTONOMOUS_STATE.json for the machine-readable state.
 
+The repository has no full-paper reproduction, current judge score, or author endorsement. The citation is in CITATION.cff and the author thank-you note is in AUTHOR_THANK_YOU.md.
+
 ## Contents
 
 | Path | Purpose |
@@ -59,6 +63,16 @@ The repository deliberately does not present the toy as AFIP performance evidenc
 | tests/ | Small contract and toy invariants |
 | STATUS.md | Human-readable current status and next action |
 | AUTONOMOUS_STATE.json | Run state, compute policy, and evidence references |
+| CLAIM_EVIDENCE.md | Six claim production paths and evidence boundaries |
+| SOURCE_AUDIT.md | Source hashes, archive audit, and paper anchors |
+| ENVIRONMENT.md | Compute policy and missing paper-scale layers |
+| REPORT.md | Final scoped verdict and claim outcomes |
+| CITATION.cff | Machine-readable citation |
+| AUTHOR_THANK_YOU.md | Thank-you note to the paper authors |
+| BRANCH_AUDIT.md | Repository, branch, and attribution audit |
+| claims.json | Machine-readable claim expansion |
+| EVIDENCE_MANIFEST.json | Hash manifest for the published state |
+| verify_final.py | Fail-closed local and fresh-clone verifier |
 
 ## Branch inventory
 
@@ -66,7 +80,7 @@ The repository deliberately does not present the toy as AFIP performance evidenc
 | --- | --- | --- |
 | main | Published source-pinned audit, documentation, and bounded local evidence | Current default branch |
 
-Only main is present. There are no hidden claim-specific branches whose behavior needs to be inferred. Future claim work should remain explicitly scoped in commits and update the claim ledger and state files together.
+Only main is present. The obsolete local attribution backup branch and original ref were removed, and there are no hidden claim-specific branches whose behavior needs to be inferred. Future claim work should remain explicitly scoped in commits and update the claim ledger and state files together.
 
 ## Claim-to-evidence ledger
 
@@ -90,6 +104,7 @@ The Claim 4 toy uses alpha=0.5, gamma=0.25, top_k=3, an 8-step history, and tau=
 From the repository root:
 
 ~~~bash
+python3 verify_final.py
 python3 src/claim4_afip_formula_toy.py
 python3 -m pytest -q tests/test_contract.py tests/test_claim4_afip.py
 shasum -a 256 evidence/source/arxiv-2605.24602.pdf

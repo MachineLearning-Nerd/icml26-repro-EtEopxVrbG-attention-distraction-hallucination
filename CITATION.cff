@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If this audit or its bounded formula toy is useful, please cite the original AFIP paper."
+title: "Correcting Visual Blur Induced by Attention Distraction to Reduce Hallucinations: Algorithm and Theory"
+type: article
+version: "1.0"
+date-released: 2026-08-17
+authors:
+  - family-names: Li
+    given-names: Quanjiang
+  - family-names: Liu
+    given-names: Zhiming
+  - family-names: Luo
+    given-names: Wei
+  - family-names: Luo
+    given-names: Tingjin
+  - family-names: Hou
+    given-names: Chenping
+identifiers:
+  - type: arxiv
+    value: "2605.24602"
+    description: "arXiv preprint"
+repository-code: "https://github.com/MachineLearning-Nerd/icml26-afip-attention-distraction-hallucination"
+url: "https://arxiv.org/abs/2605.24602"
+keywords:
+  - multimodal large language models
+  - hallucination
+  - attention
+  - visual grounding
+  - AFIP

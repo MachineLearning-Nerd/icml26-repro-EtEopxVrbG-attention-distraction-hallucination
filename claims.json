@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "repository": "MachineLearning-Nerd/icml26-afip-attention-distraction-hallucination",
+  "former_repository": "MachineLearning-Nerd/icml26-repro-EtEopxVrbG-attention-distraction-hallucination",
+  "openreview_id": "EtEopxVrbG",
+  "paper": {
+    "title": "Correcting Visual Blur Induced by Attention Distraction to Reduce Hallucinations: Algorithm and Theory",
+    "arxiv": "2605.24602v1",
+    "authors": [
+      "Quanjiang Li",
+      "Zhiming Liu",
+      "Wei Luo",
+      "Tingjin Luo",
+      "Chenping Hou"
+    ],
+    "official_implementation": "https://github.com/MIKUZ12/AFIP"
+  },
+  "overall_verdict": "INCONCLUSIVE_SCOPED_TO_SOURCE_AND_BOUNDED_TOY",
+  "publication_allowed": false,
+  "original_contract": {
+    "path": "contract/live_claims.json",
+    "claim_count": 6,
+    "precedence": "The six source-pinned claims in the original contract are preserved."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "status": "unverified",
+      "source_anchor": "main.tex:238-254",
+      "paper_claim": "Spatial attention inconsistency and higher entropy are associated with hallucinated object tokens.",
+      "producer": "COCO captions, attention traces, CHAIR labels, entropy/KL statistics, and bootstrap comparison.",
+      "local_evidence": "Source and feasibility audit only; no attention traces or labels."
+    },
+    {
+      "id": "C2",
+      "status": "unverified",
+      "source_anchor": "main.tex:257-272",
+      "paper_claim": "Visual attention ratio fades and hallucinations cluster in low-VAR regions.",
+      "producer": "Layer-wise attention capture, VAR trajectory, normalized token positions, and real-versus-hallucinated comparison.",
+      "local_evidence": "No VAR traces or token-level outputs."
+    },
+    {
+      "id": "C3",
+      "status": "unverified",
+      "source_anchor": "main.tex:380-417",
+      "paper_claim": "Cross-head inconsistency increases the complexity bound and weakens generalization.",
+      "producer": "Independent audit of Theorems 1 and 2 under the stated function-class assumptions.",
+      "local_evidence": "Pinned theorem source only; no independent proof audit."
+    },
+    {
+      "id": "C4",
+      "status": "toy_source_formula",
+      "source_anchor": "main.tex:282-378",
+      "paper_claim": "AFIP combines mean/variance correction, eight-step historical attention, and dynamic gating.",
+      "producer": "Top-k head selection, Eq. 2/6/4/5/6-6/7/8, textual-compilation-layer intervention, and Algorithm 1.",
+      "local_evidence": "Fixed-logit three-head/four-token toy with active and inactive gate controls."
+    },
+    {
+      "id": "C5",
+      "status": "unverified",
+      "source_anchor": "main.tex:423-450; main.tex:1091-1100; tab/chair1.tex:5-70",
+      "paper_claim": "AFIP improves CHAIR on the 500-image COCO setup at up to 512 generated tokens.",
+      "producer": "MLLM caption generation followed by sentence/object CHAIR against COCO annotations.",
+      "local_evidence": "Paper table only; no models, data, captions, or evaluator output."
+    },
+    {
+      "id": "C6",
+      "status": "unverified",
+      "source_anchor": "main.tex:423-442; main.tex:1091-1100; tab/pope.tex:5-39",
+      "paper_claim": "AFIP leads POPE accuracy across Random, Popular, and Adversarial settings.",
+      "producer": "Binary POPE inference and accuracy/F1 aggregation across all three samplers.",
+      "local_evidence": "Paper table only; no questions, model outputs, or evaluator output."
+    }
+  ]
+}
